@@ -231,3 +231,10 @@ return file.getPublicUrl();  # or generate signed URL for private
 String url = storage.sign("chops-user-files", userId + "/doc.pdf", Duration.ofMinutes(15));
 // → https://bucket.s3.amazonaws.com/user-42/doc.pdf?X-Amz-Signature=...
 ```
+
+
+## 💬 Where to talk
+- Bug → Issues
+- Feature request / idea → Discussions
+## 📄 License
+MIT
